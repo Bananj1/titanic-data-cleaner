@@ -1,0 +1,6 @@
+.venv/
+_pychache_
+*.pyc
+.DS_Store
+train.csv
+clean_titanic.csv
